@@ -1,0 +1,106 @@
+{
+ "Resultado": {
+  "T": 1.119,
+  "T_bruto": 2.44,
+  "n": 27,
+  "brier": 0.2526,
+  "brier_ajustado": 0.2492,
+  "do_mercado": true
+ },
+ "Dupla chance": {
+  "T": 1.119,
+  "T_bruto": 2.44,
+  "n": 27,
+  "brier": 0.2526,
+  "brier_ajustado": 0.2492,
+  "do_mercado": true
+ },
+ "Total de gols": {
+  "T": 1.032,
+  "T_bruto": 1.14,
+  "n": 90,
+  "brier": 0.1724,
+  "brier_ajustado": 0.1724,
+  "do_mercado": false
+ },
+ "Ambos marcam": {
+  "T": 1.065,
+  "T_bruto": 2.14,
+  "n": 18,
+  "brier": 0.2509,
+  "brier_ajustado": 0.2494,
+  "do_mercado": true
+ },
+ "Combinadas": {
+  "T": 1.015,
+  "T_bruto": 1.18,
+  "n": 27,
+  "brier": 0.1816,
+  "brier_ajustado": 0.1815,
+  "do_mercado": false
+ },
+ "Gols por time": {
+  "T": 1.077,
+  "T_bruto": 1.72,
+  "n": 36,
+  "brier": 0.2357,
+  "brier_ajustado": 0.2338,
+  "do_mercado": false
+ },
+ "Handicap": {
+  "T": 1.014,
+  "T_bruto": 1.24,
+  "n": 18,
+  "brier": 0.1763,
+  "brier_ajustado": 0.1762,
+  "do_mercado": false
+ },
+ "1º tempo": {
+  "T": 0.995,
+  "T_bruto": 0.96,
+  "n": 45,
+  "brier": 0.2118,
+  "brier_ajustado": 0.2117,
+  "do_mercado": false
+ },
+ "Placar exato": {
+  "T": 1.0,
+  "T_bruto": 1.0,
+  "n": 54,
+  "brier": 0.0691,
+  "brier_ajustado": 0.0691,
+  "do_mercado": false
+ },
+ "Escanteios": {
+  "T": 0.903,
+  "T_bruto": 0.58,
+  "n": 90,
+  "brier": 0.2167,
+  "brier_ajustado": 0.2151,
+  "do_mercado": false
+ },
+ "Cartões": {
+  "T": 0.951,
+  "T_bruto": 0.68,
+  "n": 54,
+  "brier": 0.2147,
+  "brier_ajustado": 0.2139,
+  "do_mercado": false
+ },
+ "Impedimentos": {
+  "T": 0.969,
+  "T_bruto": 0.8,
+  "n": 54,
+  "brier": 0.2195,
+  "brier_ajustado": 0.2193,
+  "do_mercado": false
+ },
+ "Empate anula": {
+  "T": 1.058,
+  "T_bruto": 2.5,
+  "n": 12,
+  "brier": 0.3339,
+  "brier_ajustado": 0.3287,
+  "do_mercado": true
+ }
+}
