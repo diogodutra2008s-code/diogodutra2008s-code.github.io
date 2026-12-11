@@ -1,0 +1,102 @@
+{
+ "apostas": [
+  {
+   "id": "A1",
+   "data": "2026-12-10",
+   "site": "",
+   "valor": 30,
+   "odd": 10.344,
+   "descricao": "Múltipla 6 jogos (Europa League)",
+   "status": "perdeu",
+   "selecoes": [
+    {
+     "jogo_id": "mil-sun",
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "jogo": "Milan x Sunderland",
+     "mercado": "Vitória Milan",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.87,
+     "p": 0.6745,
+     "odd_casa": 1.41,
+     "ok": 1
+    },
+    {
+     "jogo_id": "lev-bes",
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "jogo": "Bayer Leverkusen x Besiktas",
+     "mercado": "Ambos marcam: Sim",
+     "regra": {
+      "t": "btts",
+      "v": true
+     },
+     "odd": 1.45,
+     "p": 0.5627,
+     "odd_casa": 1.68,
+     "ok": 0
+    },
+    {
+     "jogo_id": "lyo-usg",
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "jogo": "Lyon x Union Saint-Gilloise",
+     "mercado": "Lyon ou empate",
+     "regra": {
+      "t": "dc",
+      "v": "CE"
+     },
+     "odd": 1.38,
+     "p": 0.5798,
+     "odd_casa": 1.63,
+     "ok": 1
+    },
+    {
+     "jogo_id": "ben-ofi",
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "jogo": "Benfica x OFI Creta",
+     "mercado": "Mais de 2.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 2.5
+     },
+     "odd": 1.23,
+     "p": 0.6623,
+     "odd_casa": 1.42,
+     "ok": 1
+    },
+    {
+     "jogo_id": "rso-tor",
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "jogo": "Real Sociedad x Torreense",
+     "mercado": "Menos de 4.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "under",
+      "l": 4.5
+     },
+     "odd": 1.45,
+     "p": 0.6639,
+     "odd_casa": 1.42,
+     "ok": 0
+    },
+    {
+     "jogo_id": "bou-plz",
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "jogo": "Bournemouth x Viktoria Plzen",
+     "mercado": "Viktoria Plzen mais de 0.5 gols",
+     "regra": {
+      "t": "gols_time",
+      "lado": "F",
+      "l": 0.5
+     },
+     "odd": 1.55,
+     "p": 0.6571,
+     "odd_casa": 1.44,
+     "ok": 1
+    }
+   ]
+  }
+ ]
+}
