@@ -1,311 +1,2859 @@
 {
- "competicao": "Jogos de 10/12/2026 — Europa League e Conference League",
- "data": "2026-12-10",
+ "competicao": "Jogos da semana 14 a 20/12/2026, por dia e por campeonato",
+ "data": "2026-12-14",
  "fuso": "-03:00",
  "modo": "estatistico",
- "media_gols_time": 1.425,
- "atualizado": "10/12/2026 às 14h25 (Brasília), base estatística",
+ "media_gols_time": 1.5,
+ "atualizado": "14/12/2026 às 07h57 (Brasília)",
  "fontes": [
-  "Estatística dos times: thestatsapi.com, Europa League (atualizado 10/12/2026 07:08 UTC; média da competição 2,85 gols por jogo). Números de Besiktas, Benfica, OFI e Plzen incluem eliminatórias. Campanha no campeonato nacional (thestatsapi.com, 09–10/12/2026): Milan, Bournemouth, Sunderland, Leverkusen, Lyon, Real Sociedad e Benfica.",
-  "Cotações do mercado só para comparação: Cotações consultadas em 10/12/2026, manhã: footballpredictions.ai, wincomparator.com, oddspedia.com (melhor odd), club.betcity.nl, kickoff.co.uk (Bet365), blog.etoto.pl, betmines.com"
+  "Estatística dos times (gols pró/contra e jogos no campeonato): thestatsapi.com, atualizado em 13/12/2026 (médias de gols por jogo: Serie A 3,07; Premier League 2,80; La Liga 3,06; Süper Lig 3,04; Liga Portugal 2,71). Cada jogo é calculado com a média do seu campeonato.",
+  "Escanteios, cartões e impedimentos: médias das ligas (o modelo só usa números por time quando tem os dois times).",
+  "Forma e horários: ferramenta de dados esportivos (Sportradar), squawka.com, kickoff.co.uk, medyasiyahbeyaz.com; agenda: mantosdofutebol.com.br.",
+  "Notícias (14/12/2026): fantamaster.it, squawka.com, comuniate.com, diadejogo.pt, flashscore, maxifoot.fr, medyasiyahbeyaz.com, kickoff.co.uk.",
+  "Cotações só para comparação: kickoff.co.uk (Bet365) e oddspedia.com, consultadas em 14/12/2026 de manhã; probabilidades de mercado Sportradar nas ligas da ferramenta de dados."
  ],
  "jogos": [
   {
-   "id": "mil-sun",
-   "hora": "17:00",
-   "liga": "Europa League",
+   "id": "seg-gaz-bes",
+   "hora": "seg 14:00",
+   "inicio": "2026-12-14T14:00:00-03:00",
+   "liga": "Süper Lig (Turquia)",
+   "media_gols_time": 1.52,
    "casa": {
-    "nome": "Milan",
-    "sigla": "MIL",
-    "gf": 8,
-    "ga": 9,
-    "jogos": 5,
-    "liga": {
-     "gf": 30,
-     "ga": 14,
-     "jogos": 14,
-     "media_gols_time": 1.545
-    }
-   },
-   "fora": {
-    "nome": "Sunderland",
-    "sigla": "SUN",
-    "gf": 5,
-    "ga": 5,
-    "jogos": 5,
-    "liga": {
-     "gf": 10,
-     "ga": 21,
-     "jogos": 14,
-     "media_gols_time": 1.375
-    }
-   },
-   "odds_mercado": {
-    "1x2": [
-     [
-      2.05,
-      3.7,
-      3.8
-     ],
-     [
-      1.75,
-      3.5,
-      4.2
-     ]
-    ],
-    "over25": [
-     [
-      1.8,
-      2.0
-     ]
-    ],
-    "btts": [
-     [
-      1.7,
-      2.05
-     ]
-    ]
-   },
-   "casas": {},
-   "notas": []
-  },
-  {
-   "id": "lev-bes",
-   "hora": "17:00",
-   "liga": "Europa League",
-   "casa": {
-    "nome": "Bayer Leverkusen",
-    "sigla": "LEV",
+    "nome": "Gaziantep FK",
+    "sigla": "GAZ",
     "gf": 10,
-    "ga": 1,
-    "jogos": 5,
-    "liga": {
-     "gf": 29,
-     "ga": 19,
-     "jogos": 12,
-     "media_gols_time": 1.715
-    }
+    "ga": 24,
+    "jogos": 14
    },
    "fora": {
-    "nome": "Besiktas",
+    "nome": "Beşiktaş",
     "sigla": "BES",
-    "gf": 21,
-    "ga": 10,
-    "jogos": 11
+    "gf": 34,
+    "ga": 17,
+    "jogos": 14,
+    "ajuste_ataque": 0.93
    },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Beşiktaş sem Trossard (suspenso por amarelos), principal criador do time",
+      "efeito": "ataque do Beşiktaş x0,93",
+      "fonte": "Medya Siyah Beyaz",
+      "url": "https://medyasiyahbeyaz.com/gaziantep-fk-besiktas-maci-ne-zaman-saat-kacta"
+     },
+     {
+      "texto": "Beşiktaş também sem Ndidi e Agbadou (lesionados); Vlahović e Murillo voltam ao grupo",
+      "efeito": "só contexto",
+      "fonte": "Medya Siyah Beyaz",
+      "url": "https://medyasiyahbeyaz.com/gaziantep-fk-besiktas-maci-ne-zaman-saat-kacta"
+     },
+     {
+      "texto": "Gaziantep é 17º, com 8 pontos e nenhuma vitória em casa no campeonato",
+      "efeito": "só contexto",
+      "fonte": "Medya Siyah Beyaz",
+      "url": "https://medyasiyahbeyaz.com/gaziantep-fk-besiktas-maci-ne-zaman-saat-kacta"
+     }
+    ],
+    "desfalques_casa": "nenhum informado",
+    "desfalques_fora": "Trossard (suspenso), Ndidi, Agbadou",
+    "escalacao": "provável",
+    "forma_casa": "DDDDD",
+    "forma_fora": "VEVVE",
+    "arbitro": "Mehmet Türkmen",
+    "h2h": "Em 14 jogos: Beşiktaş 6 vitórias, Gaziantep 4, 4 empates; Beşiktaş venceu a última visita (2-0)."
+   },
+   "notas": [
+    "Beşiktaş invicto há 6 jogos no campeonato"
+   ],
    "odds_mercado": {
     "1x2": [
      [
-      1.55,
-      4.2,
-      4.8
+      5.75,
+      4.33,
+      1.45
      ]
     ],
     "over25": [
-     [
-      1.44,
-      2.75
-     ]
-    ],
-    "btts": [
      [
       1.5,
       2.5
      ]
-    ]
-   },
-   "casas": {},
-   "notas": [
-    "Leverkusen sofreu só 1 gol em 5 jogos na Europa League"
-   ]
-  },
-  {
-   "id": "ben-ofi",
-   "hora": "17:00",
-   "liga": "Europa League",
-   "casa": {
-    "nome": "Benfica",
-    "sigla": "BEN",
-    "gf": 32,
-    "ga": 13,
-    "jogos": 11,
-    "liga": {
-     "gf": 38,
-     "ga": 10,
-     "jogos": 13,
-     "media_gols_time": 1.355
-    }
-   },
-   "fora": {
-    "nome": "OFI Creta",
-    "sigla": "OFI",
-    "gf": 11,
-    "ga": 7,
-    "jogos": 7
-   },
-   "odds_mercado": {
-    "1x2": [
+    ],
+    "btts": [
      [
-      1.2,
-      7.75,
-      16.0
-     ],
-     [
-      1.18,
-      6.5,
-      15.0
-     ],
-     [
-      1.12,
-      8.0,
-      15.0
+      1.62,
+      2.2
      ]
     ]
    },
-   "casas": {},
-   "notas": []
-  },
-  {
-   "id": "bou-plz",
-   "hora": "17:00",
-   "liga": "Europa League",
-   "casa": {
-    "nome": "Bournemouth",
-    "sigla": "BOU",
-    "gf": 13,
-    "ga": 3,
-    "jogos": 5,
-    "liga": {
-     "gf": 20,
-     "ga": 17,
-     "jogos": 14,
-     "media_gols_time": 1.375
-    }
-   },
-   "fora": {
-    "nome": "Viktoria Plzen",
-    "sigla": "PLZ",
-    "gf": 11,
-    "ga": 11,
-    "jogos": 7
-   },
-   "odds_mercado": {
+   "casas": {
     "1x2": [
-     [
-      1.17,
-      7.0,
-      15.0
-     ],
-     [
-      1.18,
-      6.5,
-      11.0
-     ]
+     "Bet365"
+    ],
+    "over25": [
+     "Bet365"
+    ],
+    "btts": [
+     "Bet365"
     ]
-   },
-   "casas": {},
-   "notas": [
-    "Bournemouth lidera a Europa League com 100%"
-   ]
+   }
   },
   {
-   "id": "lyo-usg",
-   "hora": "17:00",
-   "liga": "Europa League",
+   "id": "seg-ata-gen",
+   "hora": "seg 14:30",
+   "inicio": "2026-12-14T14:30:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
    "casa": {
-    "nome": "Lyon",
-    "sigla": "LYO",
-    "gf": 6,
-    "ga": 7,
-    "jogos": 5,
-    "liga": {
-     "gf": 19,
-     "ga": 13,
-     "jogos": 13,
-     "media_gols_time": 1.48
-    }
+    "nome": "Atalanta",
+    "sigla": "ATA",
+    "gf": 25,
+    "ga": 27,
+    "jogos": 14,
+    "ajuste_ataque": 0.96,
+    "ajuste_defesa": 1.03
    },
    "fora": {
-    "nome": "Union Saint-Gilloise",
-    "sigla": "USG",
-    "gf": 12,
-    "ga": 4,
-    "jogos": 5
+    "nome": "Genoa",
+    "sigla": "GEN",
+    "gf": 15,
+    "ga": 22,
+    "jogos": 14
    },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Atalanta jogou quinta pela Conference League em Riga, na Letônia (venceu por 6 a 1), e entra com 3 dias de descanso",
+      "efeito": "ataque da Atalanta x0,96 e defesa x1,03",
+      "fonte": "Flashscore",
+      "url": "https://www.flashscore.com/news/soccer-conference-league-riga-atalanta-report-december-10th-2026/2uqgYFUQ/"
+     },
+     {
+      "texto": "Kessié é dúvida física na Atalanta; se não for, Pasalic joga",
+      "efeito": "só contexto",
+      "fonte": "Fantamaster",
+      "url": "https://www.fantamaster.it/probabili-formazioni-atalanta-genoa-15-giornata-seriea-2026-2027/"
+     },
+     {
+      "texto": "Genoa com disputas abertas no meio e no ataque (Sow/Wiafe, Messias/Vitinha); nenhum desfalque confirmado",
+      "efeito": "só contexto",
+      "fonte": "Fantamaster",
+      "url": "https://www.fantamaster.it/probabili-formazioni-atalanta-genoa-15-giornata-seriea-2026-2027/"
+     }
+    ],
+    "desfalques_casa": "Kessié (dúvida)",
+    "desfalques_fora": "nenhum confirmado",
+    "escalacao": "provável",
+    "forma_casa": "DVEVE",
+    "h2h": "Em Bérgamo desde 2015: Atalanta 5 vitórias, 4 empates, Genoa 2."
+   },
+   "notas": [],
    "odds_mercado": {
     "1x2": [
      [
-      2.08,
-      3.85,
-      3.4
-     ],
-     [
-      2.1,
-      3.3,
-      3.1
-     ]
-    ]
-   },
-   "casas": {},
-   "notas": []
-  },
-  {
-   "id": "rso-tor",
-   "hora": "17:00",
-   "liga": "Europa League",
-   "casa": {
-    "nome": "Real Sociedad",
-    "sigla": "RSO",
-    "gf": 10,
-    "ga": 6,
-    "jogos": 5,
-    "liga": {
-     "gf": 26,
-     "ga": 34,
-     "jogos": 16,
-     "media_gols_time": 1.525
-    }
-   },
-   "fora": {
-    "nome": "Torreense",
-    "sigla": "TOR",
-    "gf": 8,
-    "ga": 11,
-    "jogos": 5
-   },
-   "odds_mercado": {
-    "1x2": [
-     [
-      1.25,
-      6.0,
-      10.0
-     ],
-     [
-      1.2,
-      8.0,
-      14.0
-     ],
-     [
-      1.22,
-      5.8,
-      11.0
+      1.83,
+      3.8,
+      4.0
      ]
     ],
     "over25": [
      [
-      1.33,
-      3.4
+      1.62,
+      2.3
+     ]
+    ],
+    "btts": [
+     [
+      1.57,
+      2.25
+     ]
+    ]
+   },
+   "casas": {
+    "1x2": [
+     "Bet365"
+    ],
+    "over25": [
+     "Bet365"
+    ],
+    "btts": [
+     "Bet365"
+    ]
+   },
+   "mercado_1x2": {
+    "casa": 52.5,
+    "empate": 24.3,
+    "fora": 23.2
+   }
+  },
+  {
+   "id": "seg-juv-mon",
+   "hora": "seg 16:45",
+   "inicio": "2026-12-14T16:45:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Juventus",
+    "sigla": "JUV",
+    "gf": 23,
+    "ga": 15,
+    "jogos": 14,
+    "ajuste_ataque": 0.96,
+    "ajuste_defesa": 1.03
+   },
+   "fora": {
+    "nome": "Monza",
+    "sigla": "MON",
+    "gf": 22,
+    "ga": 29,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Juventus jogou quinta pela Europa League em Bucareste (5 a 1 no Hapoel Beer Sheva)",
+      "efeito": "ataque da Juventus x0,96 e defesa x1,03",
+      "fonte": "Flashscore",
+      "url": "https://www.flashscore.com/news/soccer-europa-league-hapoel-beer-sheva-juventus-report-december-10th-2026/UBEem6Hs/"
+     },
+     {
+      "texto": "Kolo Muani cumpre mais um jogo de suspensão; Woltemade deve ser o centroavante",
+      "efeito": "só contexto",
+      "fonte": "Fantamaster",
+      "url": "https://www.fantamaster.it/probabili-formazioni-juventus-monza-15-giornata-seriea-2026-2027/"
+     },
+     {
+      "texto": "Monza sem o lateral Birindelli (lesão séria); Varela é dúvida e Cutrone pode começar",
+      "efeito": "só contexto",
+      "fonte": "Fantamaster",
+      "url": "https://www.fantamaster.it/probabili-formazioni-juventus-monza-15-giornata-seriea-2026-2027/"
+     },
+     {
+      "texto": "Monza perdeu os últimos 5 jogos fora de casa no campeonato",
+      "efeito": "só contexto",
+      "fonte": "Kickoff",
+      "url": "https://www.kickoff.co.uk/italian-serie-a-predictions-stats-odds/juventus-vs-ac-monza/"
+     }
+    ],
+    "desfalques_casa": "Kolo Muani (suspenso)",
+    "desfalques_fora": "Birindelli; Varela (dúvida)",
+    "escalacao": "provável",
+    "forma_casa": "VEVDV",
+    "h2h": "Juventus venceu os últimos 4 jogos de campeonato contra o Monza (Kickoff)."
+   },
+   "notas": [],
+   "odds_mercado": {
+    "1x2": [
+     [
+      1.36,
+      5.0,
+      8.0
+     ]
+    ],
+    "over25": [
+     [
+      1.67,
+      2.2
+     ]
+    ],
+    "btts": [
+     [
+      2.0,
+      1.75
+     ]
+    ]
+   },
+   "casas": {
+    "1x2": [
+     "Bet365"
+    ],
+    "over25": [
+     "Bet365"
+    ],
+    "btts": [
+     "Bet365"
+    ]
+   },
+   "mercado_1x2": {
+    "casa": 70.0,
+    "empate": 18.3,
+    "fora": 11.7
+   }
+  },
+  {
+   "id": "seg-hul-tot",
+   "hora": "seg 17:00",
+   "inicio": "2026-12-14T17:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Hull City",
+    "sigla": "HUL",
+    "gf": 19,
+    "ga": 14,
+    "jogos": 14,
+    "ajuste_ataque": 0.92
+   },
+   "fora": {
+    "nome": "Tottenham",
+    "sigla": "TOT",
+    "gf": 16,
+    "ga": 13,
+    "jogos": 14,
+    "ajuste_ataque": 0.95
+   },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Hull sem o artilheiro McBurnie, suspenso",
+      "efeito": "ataque do Hull x0,92",
+      "fonte": "Squawka",
+      "url": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+     },
+     {
+      "texto": "Hull com seis lesionados (Iroegbunam, Matazo, Stroud, Morita, Targett, Vaz); Gelhardt é dúvida",
+      "efeito": "só contexto",
+      "fonte": "Squawka",
+      "url": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+     },
+     {
+      "texto": "Tottenham sem Simons, Odobert, Savio, Mudryk e Tel (lesionados)",
+      "efeito": "ataque do Tottenham x0,95",
+      "fonte": "Squawka",
+      "url": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+     },
+     {
+      "texto": "Tottenham venceu os últimos 4 jogos de liga contra o Hull e nunca perdeu em Hull desde 2009",
+      "efeito": "só contexto",
+      "fonte": "Kickoff",
+      "url": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/hull-vs-tottenham/"
+     }
+    ],
+    "desfalques_casa": "McBurnie (suspenso), Iroegbunam, Matazo, Stroud, Morita, Targett, Vaz; Gelhardt (dúvida)",
+    "desfalques_fora": "Simons, Odobert, Savio, Mudryk, Tel",
+    "escalacao": "provável",
+    "forma_casa": "DVVEV",
+    "forma_fora": "DVVEE",
+    "h2h": "Tottenham venceu os últimos 4 jogos de liga contra o Hull."
+   },
+   "notas": [],
+   "odds_mercado": {
+    "1x2": [
+     [
+      4.5,
+      3.6,
+      1.8
+     ]
+    ],
+    "over25": [
+     [
+      1.91,
+      1.91
+     ]
+    ],
+    "btts": [
+     [
+      1.8,
+      1.95
+     ]
+    ]
+   },
+   "casas": {
+    "1x2": [
+     "Bet365"
+    ],
+    "over25": [
+     "Bet365"
+    ],
+    "btts": [
+     "Bet365"
+    ]
+   },
+   "mercado_1x2": {
+    "casa": 21.4,
+    "empate": 26.0,
+    "fora": 52.6
+   }
+  },
+  {
+   "id": "seg-esp-cel",
+   "hora": "seg 17:00",
+   "inicio": "2026-12-14T17:00:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Espanyol",
+    "sigla": "ESP",
+    "gf": 16,
+    "ga": 16,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Celta de Vigo",
+    "sigla": "CEL",
+    "gf": 13,
+    "ga": 18,
+    "jogos": 15,
+    "ajuste_ataque": 0.89,
+    "ajuste_defesa": 1.03
+   },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Celta sem Iago Aspas (lesão muscular, cerca de 4 semanas) e sem Álvaro Núñez (apendicite)",
+      "efeito": "ataque do Celta x0,93",
+      "fonte": "Comuniate",
+      "url": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+     },
+     {
+      "texto": "Celta jogou quinta pela Europa League em Marselha (1 a 1)",
+      "efeito": "ataque do Celta x0,96 e defesa x1,03 (junto com Aspas: ataque x0,89)",
+      "fonte": "Maxifoot",
+      "url": "https://www.maxifoot.fr/football/article-66827.htm"
+     },
+     {
+      "texto": "Espanyol sem El Hilali (expulso em Mendizorroza), Moscardó, Cala e Kike García",
+      "efeito": "só contexto",
+      "fonte": "Comuniate",
+      "url": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+     },
+     {
+      "texto": "Espanyol invicto desde a chegada de Eder Sarabia, mas sem marcar em casa há 3 jogos; Celta perdeu os 3 últimos",
+      "efeito": "só contexto",
+      "fonte": "Kickoff",
+      "url": "https://www.kickoff.co.uk/spanish-la-liga-predictions-stats-odds/espanyol-vs-celta/"
+     }
+    ],
+    "desfalques_casa": "El Hilali (suspenso), Moscardó, Cala, Kike García",
+    "desfalques_fora": "Iago Aspas, Álvaro Núñez; Cáceres (dúvida)",
+    "escalacao": "provável",
+    "forma_casa": "VEVEE",
+    "h2h": "Últimos: Espanyol 2-2 Celta e Celta 0-1 Espanyol (25/26)."
+   },
+   "notas": [],
+   "odds_mercado": {
+    "1x2": [
+     [
+      2.55,
+      3.1,
+      2.9
+     ]
+    ],
+    "over25": [
+     [
+      2.1,
+      1.73
+     ]
+    ],
+    "btts": [
+     [
+      1.8,
+      1.95
+     ]
+    ]
+   },
+   "casas": {
+    "1x2": [
+     "Bet365"
+    ],
+    "over25": [
+     "Bet365"
+    ],
+    "btts": [
+     "Bet365"
+    ]
+   },
+   "mercado_1x2": {
+    "casa": 36.8,
+    "empate": 29.9,
+    "fora": 33.3
+   }
+  },
+  {
+   "id": "seg-ben-bra",
+   "hora": "seg 17:15",
+   "inicio": "2026-12-14T17:15:00-03:00",
+   "liga": "Liga Portugal",
+   "media_gols_time": 1.355,
+   "casa": {
+    "nome": "Benfica",
+    "sigla": "BEN",
+    "gf": 38,
+    "ga": 10,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Sporting de Braga",
+    "sigla": "BRA",
+    "gf": 17,
+    "ga": 14,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Benfica sem Tomás Araújo e Durán (suspensos) e Leandro Barreiro (lesionado); Bah é dúvida",
+      "efeito": "só contexto",
+      "fonte": "Dia de Jogo",
+      "url": "https://diadejogo.pt/noticias/benfica-sem-tomas-araujo-e-duran-ante-o-braga-2026-12-13"
+     },
+     {
+      "texto": "Benfica fez 6 a 1 no OFI Creta pela Europa League na quinta, em casa",
+      "efeito": "só contexto (jogo em casa, sem viagem)",
+      "fonte": "Dia de Jogo",
+      "url": "https://diadejogo.pt/noticias/benfica-sem-tomas-araujo-e-duran-ante-o-braga-2026-12-13"
+     },
+     {
+      "texto": "Braga invicto há nove jogos; Benfica não venceu o Braga no campeonato em 24/25 nem em 25/26",
+      "efeito": "só contexto",
+      "fonte": "Flashscore",
+      "url": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-benfica-e-sc-braga-concentram-atencoes-da-jornada-na-luz/zJpBV85U/"
+     }
+    ],
+    "desfalques_casa": "Tomás Araújo e Durán (suspensos), Leandro Barreiro; Bah (dúvida)",
+    "desfalques_fora": "nenhum confirmado",
+    "escalacao": "provável",
+    "h2h": "Último encontro: Benfica 2-2 Braga (maio/2026)."
+   },
+   "notas": [],
+   "odds_mercado": {
+    "1x2": [
+     [
+      1.48,
+      4.85,
+      7.0
      ]
     ],
     "btts": [
      [
       1.67,
-      2.1
+      2.25
      ]
     ]
    },
-   "casas": {},
+   "casas": {
+    "1x2": [
+     "Oddspedia (melhor cotação)"
+    ],
+    "btts": [
+     "bet365 / DraftKings"
+    ]
+   }
+  },
+  {
+   "id": "qui-aja-get",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Ajax",
+    "sigla": "AJA",
+    "gf": 13,
+    "ga": 5,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Getafe",
+    "sigla": "GET",
+    "gf": 7,
+    "ga": 9,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-ata-mjl",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Atalanta",
+    "sigla": "ATA",
+    "gf": 13,
+    "ga": 7,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Mjällby",
+    "sigla": "MJL",
+    "gf": 5,
+    "ga": 3,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-int-agf",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Inter d'Escaldes",
+    "sigla": "INT",
+    "gf": 5,
+    "ga": 11,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "AGF Aarhus",
+    "sigla": "AGF",
+    "gf": 6,
+    "ga": 3,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-uni-cop",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Universitatea Craiova",
+    "sigla": "UNI",
+    "gf": 9,
+    "ga": 6,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Copenhague",
+    "sigla": "COP",
+    "gf": 8,
+    "ga": 6,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-csk-thu",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "CSKA Sofia",
+    "sigla": "CSK",
+    "gf": 6,
+    "ga": 8,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Thun",
+    "sigla": "THU",
+    "gf": 5,
+    "ga": 10,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-est-tra",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Estrela Vermelha",
+    "sigla": "EST",
+    "gf": 8,
+    "ga": 7,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Trabzonspor",
+    "sigla": "TRA",
+    "gf": 10,
+    "ga": 4,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-mid-haj",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Midtjylland",
+    "sigla": "MID",
+    "gf": 8,
+    "ga": 8,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Hajduk Split",
+    "sigla": "HAJ",
+    "gf": 3,
+    "ga": 8,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-nor-kup",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Nordsjælland",
+    "sigla": "NOR",
+    "gf": 10,
+    "ga": 7,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "KuPS",
+    "sigla": "KUP",
+    "gf": 2,
+    "ga": 11,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-twe-kai",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Twente",
+    "sigla": "TWE",
+    "gf": 9,
+    "ga": 5,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Kairat Almaty",
+    "sigla": "KAI",
+    "gf": 4,
+    "ga": 10,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-jab-ibe",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Jablonec",
+    "sigla": "JAB",
+    "gf": 5,
+    "ga": 6,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Iberia 1999",
+    "sigla": "IBE",
+    "gf": 3,
+    "ga": 6,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-bor-rig",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Borac Banja Luka",
+    "sigla": "BOR",
+    "gf": 5,
+    "ga": 8,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Riga",
+    "sigla": "RIG",
+    "gf": 4,
+    "ga": 11,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-gen-bra",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Gent",
+    "sigla": "GEN",
+    "gf": 5,
+    "ga": 5,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Brann",
+    "sigla": "BRA",
+    "gf": 9,
+    "ga": 7,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-kau-fre",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Kauno Žalgiris",
+    "sigla": "KAU",
+    "gf": 4,
+    "ga": 14,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Freiburg",
+    "sigla": "FRE",
+    "gf": 8,
+    "ga": 7,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-lug-sin",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Lugano",
+    "sigla": "LUG",
+    "gf": 12,
+    "ga": 7,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Sint-Truiden",
+    "sigla": "SIN",
+    "gf": 8,
+    "ga": 1,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-mon-lin",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Monaco",
+    "sigla": "MON",
+    "gf": 12,
+    "ga": 5,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Lincoln Red Imps",
+    "sigla": "LIN",
+    "gf": 4,
+    "ga": 12,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-paf-hea",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Pafos",
+    "sigla": "PAF",
+    "gf": 4,
+    "ga": 9,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Hearts",
+    "sigla": "HEA",
+    "gf": 5,
+    "ga": 9,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-pan-bri",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Panathinaikos",
+    "sigla": "PAN",
+    "gf": 12,
+    "ga": 8,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Brighton",
+    "sigla": "BRI",
+    "gf": 11,
+    "ga": 2,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qui-bra-egn",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Conference League",
+   "media_gols_time": 1.417,
+   "casa": {
+    "nome": "Braga",
+    "sigla": "BRA",
+    "gf": 6,
+    "ga": 4,
+    "jogos": 5
+   },
+   "fora": {
+    "nome": "Egnatia",
+    "sigla": "EGN",
+    "gf": 7,
+    "ga": 6,
+    "jogos": 5
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Última rodada da fase de liga: estatística só dos 5 jogos da Conference (puxada para a média)."
+   ]
+  },
+  {
+   "id": "qua-cry-sun",
+   "hora": "qua 16:30",
+   "inicio": "2026-12-16T16:30:00-03:00",
+   "liga": "Copa da Liga Inglesa",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Crystal Palace",
+    "sigla": "CRY",
+    "gf": 18,
+    "ga": 35,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Sunderland",
+    "sigla": "SUN",
+    "gf": 12,
+    "ga": 23,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Quartas da Copa da Liga Inglesa, jogo único: rotação de titulares é comum. Estatística da Premier League."
+   ]
+  },
+  {
+   "id": "qua-liv-bou",
+   "hora": "qua 17:00",
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "liga": "Copa da Liga Inglesa",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Liverpool",
+    "sigla": "LIV",
+    "gf": 21,
+    "ga": 15,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Bournemouth",
+    "sigla": "BOU",
+    "gf": 21,
+    "ga": 21,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Quartas da Copa da Liga Inglesa, jogo único: rotação de titulares é comum. Estatística da Premier League."
+   ]
+  },
+  {
+   "id": "sáb-bre-new",
+   "hora": "sáb 09:30",
+   "inicio": "2026-12-19T09:30:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Brentford",
+    "sigla": "BRE",
+    "gf": 28,
+    "ga": 13,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Newcastle",
+    "sigla": "NEW",
+    "gf": 21,
+    "ga": 20,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 49.6,
+    "empate": 24.6,
+    "fora": 25.8
+   }
+  },
+  {
+   "id": "sáb-bou-cov",
+   "hora": "sáb 12:00",
+   "inicio": "2026-12-19T12:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Bournemouth",
+    "sigla": "BOU",
+    "gf": 21,
+    "ga": 21,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Coventry City",
+    "sigla": "COV",
+    "gf": 16,
+    "ga": 33,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 70.5,
+    "empate": 17.3,
+    "fora": 12.2
+   }
+  },
+  {
+   "id": "sáb-lee-ful",
+   "hora": "sáb 12:00",
+   "inicio": "2026-12-19T12:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Leeds United",
+    "sigla": "LEE",
+    "gf": 19,
+    "ga": 12,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Fulham",
+    "sigla": "FUL",
+    "gf": 15,
+    "ga": 20,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 52.5,
+    "empate": 25.8,
+    "fora": 21.7
+   }
+  },
+  {
+   "id": "sáb-man-hul",
+   "hora": "sáb 12:00",
+   "inicio": "2026-12-19T12:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Manchester City",
+    "sigla": "MAN",
+    "gf": 30,
+    "ga": 20,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Hull City",
+    "sigla": "HUL",
+    "gf": 19,
+    "ga": 14,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 80,
+    "empate": 12.5,
+    "fora": 7.5
+   }
+  },
+  {
+   "id": "sáb-liv-tot",
+   "hora": "sáb 14:30",
+   "inicio": "2026-12-19T14:30:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Liverpool",
+    "sigla": "LIV",
+    "gf": 21,
+    "ga": 15,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Tottenham",
+    "sigla": "TOT",
+    "gf": 16,
+    "ga": 13,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 48.8,
+    "empate": 25.2,
+    "fora": 26
+   }
+  },
+  {
+   "id": "dom-bri-ips",
+   "hora": "dom 11:00",
+   "inicio": "2026-12-20T11:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Brighton",
+    "sigla": "BRI",
+    "gf": 28,
+    "ga": 11,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Ipswich Town",
+    "sigla": "IPS",
+    "gf": 18,
+    "ga": 31,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 73,
+    "empate": 16.3,
+    "fora": 10.7
+   }
+  },
+  {
+   "id": "dom-not-eve",
+   "hora": "dom 11:00",
+   "inicio": "2026-12-20T11:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Nottingham Forest",
+    "sigla": "NOT",
+    "gf": 15,
+    "ga": 20,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Everton",
+    "sigla": "EVE",
+    "gf": 17,
+    "ga": 21,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 44.8,
+    "empate": 28.2,
+    "fora": 27
+   }
+  },
+  {
+   "id": "dom-sun-cry",
+   "hora": "dom 11:00",
+   "inicio": "2026-12-20T11:00:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Sunderland",
+    "sigla": "SUN",
+    "gf": 12,
+    "ga": 23,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Crystal Palace",
+    "sigla": "CRY",
+    "gf": 18,
+    "ga": 35,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 41.5,
+    "empate": 27.9,
+    "fora": 30.6
+   }
+  },
+  {
+   "id": "dom-ars-man",
+   "hora": "dom 13:30",
+   "inicio": "2026-12-20T13:30:00-03:00",
+   "liga": "Premier League",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Arsenal",
+    "sigla": "ARS",
+    "gf": 25,
+    "ga": 12,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Manchester United",
+    "sigla": "MAN",
+    "gf": 18,
+    "ga": 30,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 71.3,
+    "empate": 16.6,
+    "fora": 12.1
+   }
+  },
+  {
+   "id": "sáb-sev-rac",
+   "hora": "sáb 10:00",
+   "inicio": "2026-12-19T10:00:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Sevilla",
+    "sigla": "SEV",
+    "gf": 28,
+    "ga": 23,
+    "jogos": 16
+   },
+   "fora": {
+    "nome": "Racing Santander",
+    "sigla": "RAC",
+    "gf": 25,
+    "ga": 36,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 63.7,
+    "empate": 20.3,
+    "fora": 16
+   }
+  },
+  {
+   "id": "sáb-val-esp",
+   "hora": "sáb 12:15",
+   "inicio": "2026-12-19T12:15:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Valencia",
+    "sigla": "VAL",
+    "gf": 13,
+    "ga": 21,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Espanyol",
+    "sigla": "ESP",
+    "gf": 16,
+    "ga": 16,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 43,
+    "empate": 28.4,
+    "fora": 28.6
+   }
+  },
+  {
+   "id": "sáb-osa-vil",
+   "hora": "sáb 14:30",
+   "inicio": "2026-12-19T14:30:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Osasuna",
+    "sigla": "OSA",
+    "gf": 16,
+    "ga": 24,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Villarreal",
+    "sigla": "VIL",
+    "gf": 26,
+    "ga": 20,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 33.3,
+    "empate": 26.7,
+    "fora": 40
+   }
+  },
+  {
+   "id": "sáb-bar-rea",
+   "hora": "sáb 17:00",
+   "inicio": "2026-12-19T17:00:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Barcelona",
+    "sigla": "BAR",
+    "gf": 68,
+    "ga": 18,
+    "jogos": 17
+   },
+   "fora": {
+    "nome": "Real Sociedad",
+    "sigla": "REA",
+    "gf": 26,
+    "ga": 34,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 87.1,
+    "empate": 8,
+    "fora": 4.9
+   }
+  },
+  {
+   "id": "dom-ray-mla",
+   "hora": "dom 10:00",
+   "inicio": "2026-12-20T10:00:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Rayo Vallecano",
+    "sigla": "RAY",
+    "gf": 18,
+    "ga": 30,
+    "jogos": 16
+   },
+   "fora": {
+    "nome": "Málaga",
+    "sigla": "MLA",
+    "gf": 13,
+    "ga": 40,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 58.2,
+    "empate": 23,
+    "fora": 18.8
+   }
+  },
+  {
+   "id": "dom-cel-atl",
+   "hora": "dom 12:15",
+   "inicio": "2026-12-20T12:15:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Celta de Vigo",
+    "sigla": "CEL",
+    "gf": 13,
+    "ga": 18,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Atlético de Madrid",
+    "sigla": "ATL",
+    "gf": 35,
+    "ga": 20,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 23.7,
+    "empate": 26.4,
+    "fora": 49.9
+   }
+  },
+  {
+   "id": "dom-ala-elc",
+   "hora": "dom 14:30",
+   "inicio": "2026-12-20T14:30:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Alavés",
+    "sigla": "ALA",
+    "gf": 25,
+    "ga": 24,
+    "jogos": 16
+   },
+   "fora": {
+    "nome": "Elche",
+    "sigla": "ELC",
+    "gf": 17,
+    "ga": 26,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 53.6,
+    "empate": 25.5,
+    "fora": 20.9
+   }
+  },
+  {
+   "id": "dom-get-lev",
+   "hora": "dom 14:30",
+   "inicio": "2026-12-20T14:30:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Getafe",
+    "sigla": "GET",
+    "gf": 8,
+    "ga": 24,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Levante",
+    "sigla": "LEV",
+    "gf": 22,
+    "ga": 30,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 40.1,
+    "empate": 29.1,
+    "fora": 30.8
+   }
+  },
+  {
+   "id": "dom-dep-rea",
+   "hora": "dom 17:00",
+   "inicio": "2026-12-20T17:00:00-03:00",
+   "liga": "La Liga",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Deportivo La Coruña",
+    "sigla": "DEP",
+    "gf": 19,
+    "ga": 23,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Real Madrid",
+    "sigla": "REA",
+    "gf": 39,
+    "ga": 14,
+    "jogos": 16
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 10,
+    "empate": 14.2,
+    "fora": 75.8
+   }
+  },
+  {
+   "id": "sex-fro-laz",
+   "hora": "sex 14:30",
+   "inicio": "2026-12-18T14:30:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Frosinone",
+    "sigla": "FRO",
+    "gf": 35,
+    "ga": 26,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Lazio",
+    "sigla": "LAZ",
+    "gf": 34,
+    "ga": 13,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 32.7,
+    "empate": 23.8,
+    "fora": 43.5
+   }
+  },
+  {
+   "id": "sex-lec-int",
+   "hora": "sex 16:45",
+   "inicio": "2026-12-18T16:45:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Lecce",
+    "sigla": "LEC",
+    "gf": 14,
+    "ga": 28,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Inter",
+    "sigla": "INT",
+    "gf": 40,
+    "ga": 21,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 10.2,
+    "empate": 14.7,
+    "fora": 75.1
+   }
+  },
+  {
+   "id": "sáb-sas-par",
+   "hora": "sáb 11:00",
+   "inicio": "2026-12-19T11:00:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Sassuolo",
+    "sigla": "SAS",
+    "gf": 18,
+    "ga": 33,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Parma",
+    "sigla": "PAR",
+    "gf": 10,
+    "ga": 26,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 52.7,
+    "empate": 25.3,
+    "fora": 22
+   }
+  },
+  {
+   "id": "sáb-mil-com",
+   "hora": "sáb 14:00",
+   "inicio": "2026-12-19T14:00:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Milan",
+    "sigla": "MIL",
+    "gf": 30,
+    "ga": 14,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Como",
+    "sigla": "COM",
+    "gf": 25,
+    "ga": 13,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 37.7,
+    "empate": 26.8,
+    "fora": 35.5
+   }
+  },
+  {
+   "id": "sáb-rom-juv",
+   "hora": "sáb 16:45",
+   "inicio": "2026-12-19T16:45:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Roma",
+    "sigla": "ROM",
+    "gf": 41,
+    "ga": 14,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Juventus",
+    "sigla": "JUV",
+    "gf": 23,
+    "ga": 15,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 46.6,
+    "empate": 26.9,
+    "fora": 26.5
+   }
+  },
+  {
+   "id": "dom-fio-bol",
+   "hora": "dom 08:30",
+   "inicio": "2026-12-20T08:30:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Fiorentina",
+    "sigla": "FIO",
+    "gf": 20,
+    "ga": 30,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Bologna",
+    "sigla": "BOL",
+    "gf": 19,
+    "ga": 17,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 41.5,
+    "empate": 27.8,
+    "fora": 30.7
+   }
+  },
+  {
+   "id": "dom-tor-cag",
+   "hora": "dom 11:00",
+   "inicio": "2026-12-20T11:00:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Torino",
+    "sigla": "TOR",
+    "gf": 18,
+    "ga": 22,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Cagliari",
+    "sigla": "CAG",
+    "gf": 11,
+    "ga": 21,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 45.5,
+    "empate": 28.9,
+    "fora": 25.6
+   }
+  },
+  {
+   "id": "dom-ven-mon",
+   "hora": "dom 11:00",
+   "inicio": "2026-12-20T11:00:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Venezia",
+    "sigla": "VEN",
+    "gf": 10,
+    "ga": 26,
+    "jogos": 15
+   },
+   "fora": {
+    "nome": "Monza",
+    "sigla": "MON",
+    "gf": 22,
+    "ga": 29,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 42.7,
+    "empate": 27.2,
+    "fora": 30.1
+   }
+  },
+  {
+   "id": "dom-gen-udi",
+   "hora": "dom 14:00",
+   "inicio": "2026-12-20T14:00:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Genoa",
+    "sigla": "GEN",
+    "gf": 15,
+    "ga": 22,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Udinese",
+    "sigla": "UDI",
+    "gf": 16,
+    "ga": 33,
+    "jogos": 15
+   },
+   "extra": {
+    "noticias": []
+   },
    "notas": []
+  },
+  {
+   "id": "dom-ata-nap",
+   "hora": "dom 16:45",
+   "inicio": "2026-12-20T16:45:00-03:00",
+   "liga": "Serie A (Itália)",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Atalanta",
+    "sigla": "ATA",
+    "gf": 25,
+    "ga": 27,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Napoli",
+    "sigla": "NAP",
+    "gf": 19,
+    "ga": 15,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": []
+  },
+  {
+   "id": "sex-bay-wer",
+   "hora": "sex 16:30",
+   "inicio": "2026-12-18T16:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Bayern de Munique",
+    "sigla": "BAY",
+    "gf": 32,
+    "ga": 13,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Werder Bremen",
+    "sigla": "WER",
+    "gf": 25,
+    "ga": 23,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 71.1,
+    "empate": 15.3,
+    "fora": 13.6
+   }
+  },
+  {
+   "id": "sáb-bay-ein",
+   "hora": "sáb 11:30",
+   "inicio": "2026-12-19T11:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Bayer Leverkusen",
+    "sigla": "BAY",
+    "gf": 32,
+    "ga": 19,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Eintracht Frankfurt",
+    "sigla": "EIN",
+    "gf": 22,
+    "ga": 25,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 65.6,
+    "empate": 17.2,
+    "fora": 17.2
+   }
+  },
+  {
+   "id": "sáb-aug-pad",
+   "hora": "sáb 11:30",
+   "inicio": "2026-12-19T11:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Augsburg",
+    "sigla": "AUG",
+    "gf": 31,
+    "ga": 25,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Paderborn",
+    "sigla": "PAD",
+    "gf": 17,
+    "ga": 21,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 59,
+    "empate": 20.5,
+    "fora": 20.5
+   }
+  },
+  {
+   "id": "sáb-mai-col",
+   "hora": "sáb 11:30",
+   "inicio": "2026-12-19T11:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Mainz",
+    "sigla": "MAI",
+    "gf": 25,
+    "ga": 28,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Colônia",
+    "sigla": "COL",
+    "gf": 20,
+    "ga": 18,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 48.9,
+    "empate": 24.4,
+    "fora": 26.7
+   }
+  },
+  {
+   "id": "sáb-elv-ham",
+   "hora": "sáb 11:30",
+   "inicio": "2026-12-19T11:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Elversberg",
+    "sigla": "ELV",
+    "gf": 26,
+    "ga": 27,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Hamburgo",
+    "sigla": "HAM",
+    "gf": 13,
+    "ga": 28,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 51.2,
+    "empate": 23.6,
+    "fora": 25.2
+   }
+  },
+  {
+   "id": "sáb-rbl-bor",
+   "hora": "sáb 14:30",
+   "inicio": "2026-12-19T14:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "RB Leipzig",
+    "sigla": "RBL",
+    "gf": 36,
+    "ga": 23,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Borussia Dortmund",
+    "sigla": "BOR",
+    "gf": 23,
+    "ga": 11,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 42.8,
+    "empate": 23.1,
+    "fora": 34.1
+   }
+  },
+  {
+   "id": "dom-fre-stu",
+   "hora": "dom 11:30",
+   "inicio": "2026-12-20T11:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Freiburg",
+    "sigla": "FRE",
+    "gf": 28,
+    "ga": 14,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Stuttgart",
+    "sigla": "STU",
+    "gf": 21,
+    "ga": 23,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 46.9,
+    "empate": 24.3,
+    "fora": 28.8
+   }
+  },
+  {
+   "id": "dom-uni-hof",
+   "hora": "dom 13:30",
+   "inicio": "2026-12-20T13:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Union Berlin",
+    "sigla": "UNI",
+    "gf": 11,
+    "ga": 32,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Hoffenheim",
+    "sigla": "HOF",
+    "gf": 20,
+    "ga": 24,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 24.2,
+    "empate": 22.7,
+    "fora": 53.1
+   }
+  },
+  {
+   "id": "dom-sch-bor",
+   "hora": "dom 15:30",
+   "inicio": "2026-12-20T15:30:00-03:00",
+   "liga": "Bundesliga",
+   "media_gols_time": 1.75,
+   "casa": {
+    "nome": "Schalke 04",
+    "sigla": "SCH",
+    "gf": 9,
+    "ga": 21,
+    "jogos": 13
+   },
+   "fora": {
+    "nome": "Borussia M'gladbach",
+    "sigla": "BOR",
+    "gf": 18,
+    "ga": 34,
+    "jogos": 13
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [],
+   "mercado_1x2": {
+    "casa": 43.9,
+    "empate": 25.4,
+    "fora": 30.7
+   }
+  },
+  {
+   "id": "sáb-alv-gil",
+   "hora": "sáb 15:00",
+   "inicio": "2026-12-19T15:00:00-03:00",
+   "liga": "Liga Portugal",
+   "media_gols_time": 1.365,
+   "casa": {
+    "nome": "Alverca",
+    "sigla": "ALV",
+    "gf": 21,
+    "ga": 20,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Gil Vicente",
+    "sigla": "GIL",
+    "gf": 14,
+    "ga": 14,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": []
+  },
+  {
+   "id": "sáb-aro-cas",
+   "hora": "sáb 17:30",
+   "inicio": "2026-12-19T17:30:00-03:00",
+   "liga": "Liga Portugal",
+   "media_gols_time": 1.365,
+   "casa": {
+    "nome": "Arouca",
+    "sigla": "ARO",
+    "gf": 16,
+    "ga": 12,
+    "jogos": 14
+   },
+   "fora": {
+    "nome": "Casa Pia",
+    "sigla": "CAS",
+    "gf": 9,
+    "ga": 24,
+    "jogos": 14
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": []
+  },
+  {
+   "id": "ter-zam-rea",
+   "hora": "ter 15:00",
+   "inicio": "2026-12-15T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Zamora",
+    "sigla": "ZAM",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Real Betis",
+    "sigla": "REA",
+    "gf": 28.0,
+    "ga": 23.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "ter-cee-mla",
+   "hora": "ter 15:00",
+   "inicio": "2026-12-15T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "CE Europa",
+    "sigla": "CEE",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Málaga",
+    "sigla": "MLA",
+    "gf": 13.0,
+    "ga": 40.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "ter-ant-vil",
+   "hora": "ter 17:00",
+   "inicio": "2026-12-15T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Antequera",
+    "sigla": "ANT",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Villarreal",
+    "sigla": "VIL",
+    "gf": 26.0,
+    "ga": 20.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "ter-rea-bar",
+   "hora": "ter 17:00",
+   "inicio": "2026-12-15T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Real Zaragoza",
+    "sigla": "REA",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Barcelona",
+    "sigla": "BAR",
+    "gf": 68.0,
+    "ga": 18.0,
+    "jogos": 17,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "ter-car-sev",
+   "hora": "ter 17:00",
+   "inicio": "2026-12-15T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Cartagena",
+    "sigla": "CAR",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Sevilla",
+    "sigla": "SEV",
+    "gf": 28.0,
+    "ga": 23.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-gir-ala",
+   "hora": "qua 15:00",
+   "inicio": "2026-12-16T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Girona",
+    "sigla": "GIR",
+    "gf": 25.69,
+    "ga": 26.2,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "fora": {
+    "nome": "Alavés",
+    "sigla": "ALA",
+    "gf": 25.0,
+    "ga": 24.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-reu-rea",
+   "hora": "qua 15:00",
+   "inicio": "2026-12-16T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Reus",
+    "sigla": "REU",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Real Sociedad",
+    "sigla": "REA",
+    "gf": 26.0,
+    "ga": 34.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-mir-dep",
+   "hora": "qua 17:00",
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Mirandés",
+    "sigla": "MIR",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Deportivo La Coruña",
+    "sigla": "DEP",
+    "gf": 19.0,
+    "ga": 23.0,
+    "jogos": 15,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-aro-atl",
+   "hora": "qua 17:00",
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Arosa",
+    "sigla": "ARO",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Atlético de Madrid",
+    "sigla": "ATL",
+    "gf": 35.0,
+    "ga": 20.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-ray-osa",
+   "hora": "qua 17:00",
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Rayo Majadahonda",
+    "sigla": "RAY",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Osasuna",
+    "sigla": "OSA",
+    "gf": 16.0,
+    "ga": 24.0,
+    "jogos": 15,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-san-val",
+   "hora": "qua 17:00",
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Sant Andreu",
+    "sigla": "SAN",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Valencia",
+    "sigla": "VAL",
+    "gf": 13.0,
+    "ga": 21.0,
+    "jogos": 15,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qui-gra-ath",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Granada",
+    "sigla": "GRA",
+    "gf": 21.41,
+    "ga": 27.74,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "fora": {
+    "nome": "Athletic Bilbao",
+    "sigla": "ATH",
+    "gf": 25.0,
+    "ga": 16.0,
+    "jogos": 15,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qui-rea-rea",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.53,
+   "casa": {
+    "nome": "Real Ávila",
+    "sigla": "REA",
+    "gf": 7.1,
+    "ga": 21.42,
+    "jogos": 8,
+    "origem_stats": "sem tabela: padrão da 3ª divisão"
+   },
+   "fora": {
+    "nome": "Real Madrid",
+    "sigla": "REA",
+    "gf": 39.0,
+    "ga": 14.0,
+    "jogos": 16,
+    "origem_stats": "La Liga"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qua-cas-alb",
+   "hora": "qua 15:00",
+   "inicio": "2026-12-16T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.34,
+   "casa": {
+    "nome": "Castellón",
+    "sigla": "CAS",
+    "gf": 34,
+    "ga": 6,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "fora": {
+    "nome": "Albacete",
+    "sigla": "ALB",
+    "gf": 21,
+    "ga": 28,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qui-and-ten",
+   "hora": "qui 15:00",
+   "inicio": "2026-12-17T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.34,
+   "casa": {
+    "nome": "Andorra",
+    "sigla": "AND",
+    "gf": 22,
+    "ga": 31,
+    "jogos": 17,
+    "origem_stats": "Segunda División"
+   },
+   "fora": {
+    "nome": "Tenerife",
+    "sigla": "TEN",
+    "gf": 21,
+    "ga": 24,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "qui-cdi-spo",
+   "hora": "qui 15:00",
+   "inicio": "2026-12-17T15:00:00-03:00",
+   "liga": "Copa do Rei (Espanha)",
+   "media_gols_time": 1.34,
+   "casa": {
+    "nome": "Cádiz",
+    "sigla": "CDI",
+    "gf": 26,
+    "ga": 28,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "fora": {
+    "nome": "Sporting Gijón",
+    "sigla": "SPO",
+    "gf": 16,
+    "ga": 20,
+    "jogos": 18,
+    "origem_stats": "Segunda División"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Copa do Rei, jogo único (16 avos). Estatística do time menor convertida para o nível da La Liga (ajuste de divisão da casa)."
+   ]
+  },
+  {
+   "id": "ter-bol-pal",
+   "hora": "ter 17:00",
+   "inicio": "2026-12-15T17:00:00-03:00",
+   "liga": "Copa da Itália",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Bologna",
+    "sigla": "BOL",
+    "gf": 19.0,
+    "ga": 17.0,
+    "jogos": 15,
+    "origem_stats": "Serie A"
+   },
+   "fora": {
+    "nome": "Palermo",
+    "sigla": "PAL",
+    "gf": 32.65,
+    "ga": 32.48,
+    "jogos": 17,
+    "origem_stats": "Serie B"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Oitavas da Copa da Itália, jogo único. Time da Serie B com ajuste de divisão."
+   ]
+  },
+  {
+   "id": "qua-nap-fio",
+   "hora": "qua 17:00",
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "liga": "Copa da Itália",
+   "media_gols_time": 1.535,
+   "casa": {
+    "nome": "Napoli",
+    "sigla": "NAP",
+    "gf": 19.0,
+    "ga": 15.0,
+    "jogos": 14,
+    "origem_stats": "Serie A"
+   },
+   "fora": {
+    "nome": "Fiorentina",
+    "sigla": "FIO",
+    "gf": 20.0,
+    "ga": 30.0,
+    "jogos": 14,
+    "origem_stats": "Serie A"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Oitavas da Copa da Itália, jogo único. Time da Serie B com ajuste de divisão."
+   ]
+  },
+  {
+   "id": "ter-man-bra",
+   "hora": "ter 17:00",
+   "inicio": "2026-12-15T17:00:00-03:00",
+   "liga": "Copa da Liga Inglesa",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Manchester City",
+    "sigla": "MAN",
+    "gf": 30.0,
+    "ga": 20.0,
+    "jogos": 15,
+    "origem_stats": "Premier League"
+   },
+   "fora": {
+    "nome": "Bradford City",
+    "sigla": "BRA",
+    "gf": 11.73,
+    "ga": 24.77,
+    "jogos": 18,
+    "origem_stats": "League One"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Quartas da Copa da Liga Inglesa, jogo único: rotação de titulares é comum. Time de divisão menor com ajuste de divisão."
+   ]
+  },
+  {
+   "id": "qui-fle-eve",
+   "hora": "qui 17:00",
+   "inicio": "2026-12-17T17:00:00-03:00",
+   "liga": "Copa da Liga Inglesa",
+   "media_gols_time": 1.4,
+   "casa": {
+    "nome": "Fleetwood Town",
+    "sigla": "FLE",
+    "gf": 12.4,
+    "ga": 43.39,
+    "jogos": 19,
+    "origem_stats": "League Two"
+   },
+   "fora": {
+    "nome": "Everton",
+    "sigla": "EVE",
+    "gf": 17.0,
+    "ga": 21.0,
+    "jogos": 15,
+    "origem_stats": "Premier League"
+   },
+   "extra": {
+    "noticias": []
+   },
+   "notas": [
+    "Quartas da Copa da Liga Inglesa, jogo único: rotação de titulares é comum. Time de divisão menor com ajuste de divisão."
+   ]
+  },
+  {
+   "id": "qua-par-mam",
+   "hora": "qua 13:00",
+   "inicio": "2026-12-16T13:00:00-03:00",
+   "liga": "Mundial (Copa Intercontinental)",
+   "media_gols_time": 1.46,
+   "casa": {
+    "nome": "Paris Saint-Germain",
+    "sigla": "PAR",
+    "gf": 31.0,
+    "ga": 12.0,
+    "jogos": 14,
+    "origem_stats": "Ligue 1",
+    "ajuste_ataque": 0.893
+   },
+   "fora": {
+    "nome": "Mamelodi Sundowns",
+    "sigla": "MAM",
+    "gf": 28.88,
+    "ga": 19.68,
+    "jogos": 12,
+    "origem_stats": "Betway Premiership (África do Sul)",
+    "ajuste_ataque": 1.12
+   },
+   "extra": {
+    "noticias": [
+     {
+      "texto": "Final em campo neutro, no Ahmad Bin Ali Stadium (Catar)",
+      "efeito": "tira a vantagem de mando: ataque do PSG x0,893 e do Sundowns x1,12",
+      "fonte": "FIFA",
+      "url": "https://inside.fifa.com/news/match-schedule-announced-ntercontinental-cup-qatar-2026"
+     },
+     {
+      "texto": "Sundowns chegou à final eliminando o Palmeiras nos pênaltis (0 a 0) no Challenger Cup",
+      "efeito": "só contexto",
+      "fonte": "N+",
+      "url": "https://www.nmas.com.mx/deportes/psg-vs-mamelodi-sundowns-cuando-se-juega-la-final-de-la-copa-intercontinentalfifa-2026/"
+     }
+    ]
+   },
+   "notas": [
+    "Final do Mundial (Copa Intercontinental), campo neutro. Sundowns: estatística do campeonato sul-africano com ajuste de nível."
+   ]
   }
  ]
 }

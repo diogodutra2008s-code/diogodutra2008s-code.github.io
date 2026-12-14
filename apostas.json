@@ -97,6 +97,513 @@
      "ok": 1
     }
    ]
+  },
+  {
+   "id": "A2",
+   "data": "2026-12-12",
+   "site": "Fut365",
+   "codigo": "ATTFVBTBLL",
+   "valor": 10,
+   "odd": 20.093,
+   "descricao": "Múltipla 7 (sáb 12/12)",
+   "status": "perdeu",
+   "selecoes": [
+    {
+     "jogo_id": "s-man-che",
+     "inicio": "2026-12-12T14:30:00-03:00",
+     "jogo": "Manchester City x Chelsea",
+     "mercado": "Manchester City mais de 1.5 gols",
+     "regra": {
+      "t": "gols_time",
+      "lado": "C",
+      "l": 1.5
+     },
+     "odd": 1.47,
+     "p": 0.6743,
+     "odd_casa": 1.4,
+     "ok": 1
+    },
+    {
+     "jogo_id": "s-mal-bar",
+     "inicio": "2026-12-12T14:30:00-03:00",
+     "jogo": "Málaga x Barcelona",
+     "mercado": "Mais de 3.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 3.5
+     },
+     "odd": 1.53,
+     "p": 0.641,
+     "odd_casa": 1.47,
+     "ok": 1
+    },
+    {
+     "jogo_id": "s-bor-ein",
+     "inicio": "2026-12-12T14:30:00-03:00",
+     "jogo": "Borussia M'gladbach x Eintracht Frankfurt",
+     "mercado": "Menos de 4.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "under",
+      "l": 4.5
+     },
+     "odd": 1.43,
+     "p": 0.6628,
+     "odd_casa": 1.42,
+     "ok": 1
+    },
+    {
+     "jogo_id": "s-com-bol",
+     "inicio": "2026-12-12T16:45:00-03:00",
+     "jogo": "Como x Bologna",
+     "mercado": "Vitória Como",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.56,
+     "p": 0.5061,
+     "odd_casa": 1.87,
+     "ok": 1
+    },
+    {
+     "jogo_id": "s-nic-len",
+     "inicio": "2026-12-12T16:45:00-03:00",
+     "jogo": "Nice x Lens",
+     "mercado": "Ambos marcam: Sim",
+     "regra": {
+      "t": "btts",
+      "v": true
+     },
+     "odd": 1.51,
+     "p": 0.6145,
+     "odd_casa": 1.54,
+     "ok": 1
+    },
+    {
+     "jogo_id": "s-rea-rac",
+     "inicio": "2026-12-12T17:00:00-03:00",
+     "jogo": "Real Betis x Racing Santander",
+     "mercado": "Vitória Real Betis",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.49,
+     "p": 0.6271,
+     "odd_casa": 1.51,
+     "ok": 0
+    },
+    {
+     "jogo_id": "s-gil-spo",
+     "inicio": "2026-12-12T17:30:00-03:00",
+     "jogo": "Gil Vicente x Sporting",
+     "mercado": "Vitória Sporting",
+     "regra": {
+      "t": "1x2",
+      "v": "F"
+     },
+     "odd": 1.78,
+     "p": 0.3504,
+     "odd_casa": 2.7,
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "data": "2026-12-13",
+   "site": "Fut365",
+   "codigo": "UUWKP6Y3GF",
+   "valor": 15,
+   "odd": 22.914,
+   "descricao": "Múltipla 11 (dom 13/12, 10h17)",
+   "status": "perdeu",
+   "selecoes": [
+    {
+     "jogo_id": "d-ars-bou",
+     "inicio": "2026-12-13T11:00:00-03:00",
+     "jogo": "Arsenal x Bournemouth",
+     "mercado": "Vitória Arsenal",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.55,
+     "p": 0.5191,
+     "odd_casa": 1.83,
+     "ok": 1
+    },
+    {
+     "jogo_id": null,
+     "inicio": "2026-12-13T17:00:00-03:00",
+     "jogo": "Real Madrid x Osasuna",
+     "mercado": "Criar aposta: Real Madrid + mais de 2.5 gols",
+     "regra": null,
+     "odd": 1.28,
+     "p": 0.7405,
+     "p_fonte": "odd do site sem margem",
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-int-tor",
+     "inicio": "2026-12-13T11:00:00-03:00",
+     "jogo": "Inter x Torino",
+     "mercado": "Vitória Inter",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.28,
+     "p": 0.7228,
+     "odd_casa": 1.31,
+     "ok": 0
+    },
+    {
+     "jogo_id": "d-hof-bay",
+     "inicio": "2026-12-13T13:30:00-03:00",
+     "jogo": "Hoffenheim x Bayern de Munique",
+     "mercado": "Mais de 2.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 2.5
+     },
+     "odd": 1.26,
+     "p": 0.644,
+     "odd_casa": 1.46,
+     "ok": 1
+    },
+    {
+     "jogo_id": null,
+     "inicio": "2026-12-13T12:00:00-03:00",
+     "jogo": "Ajax x Cambuur",
+     "mercado": "Vitória Ajax",
+     "regra": null,
+     "odd": 1.31,
+     "p": 0.7236,
+     "p_fonte": "odd do site sem margem",
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-lor-lil",
+     "inicio": "2026-12-13T11:00:00-03:00",
+     "jogo": "Lorient x Lille",
+     "mercado": "Lille ou empate",
+     "regra": {
+      "t": "dc",
+      "v": "FE"
+     },
+     "odd": 1.33,
+     "p": 0.6707,
+     "odd_casa": 1.41,
+     "ok": 0
+    },
+    {
+     "jogo_id": "d-cry-man",
+     "inicio": "2026-12-13T16:00:00-03:00",
+     "jogo": "Crystal Palace x Manchester United",
+     "mercado": "Ambos marcam: Sim",
+     "regra": {
+      "t": "btts",
+      "v": true
+     },
+     "odd": 1.43,
+     "p": 0.7304,
+     "odd_casa": 1.29,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-bri-eve",
+     "inicio": "2026-12-13T11:00:00-03:00",
+     "jogo": "Brighton x Everton",
+     "mercado": "Vitória Brighton",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.73,
+     "p": 0.6685,
+     "odd_casa": 1.42,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-atl-val",
+     "inicio": "2026-12-13T10:00:00-03:00",
+     "jogo": "Atlético de Madrid x Valencia",
+     "mercado": "Vitória Atlético de Madrid",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.42,
+     "p": 0.6855,
+     "odd_casa": 1.38,
+     "ok": 0
+    },
+    {
+     "jogo_id": "d-ren-mon",
+     "inicio": "2026-12-13T13:15:00-03:00",
+     "jogo": "Rennes x Monaco",
+     "mercado": "Mais de 1.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 1.5
+     },
+     "odd": 1.17,
+     "p": 0.8585,
+     "odd_casa": 1.1,
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "data": "2026-12-13",
+   "site": "Fut365",
+   "codigo": "48U2W9JQP2",
+   "valor": 15,
+   "odd": 19.661,
+   "descricao": "Múltipla 11 (dom 13/12, 13h32)",
+   "status": "perdeu",
+   "selecoes": [
+    {
+     "jogo_id": "d-cry-man",
+     "inicio": "2026-12-13T16:00:00-03:00",
+     "jogo": "Crystal Palace x Manchester United",
+     "mercado": "Menos de 4.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "under",
+      "l": 4.5
+     },
+     "odd": 1.26,
+     "p": 0.6594,
+     "odd_casa": 1.43,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-nap-mil",
+     "inicio": "2026-12-13T16:45:00-03:00",
+     "jogo": "Napoli x Milan",
+     "mercado": "Milan ou empate",
+     "regra": {
+      "t": "dc",
+      "v": "FE"
+     },
+     "odd": 1.62,
+     "p": 0.6957,
+     "odd_casa": 1.36,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-rea-osa",
+     "inicio": "2026-12-13T17:00:00-03:00",
+     "jogo": "Real Madrid x Osasuna",
+     "mercado": "Mais de 2.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 2.5
+     },
+     "odd": 1.28,
+     "p": 0.6301,
+     "odd_casa": 1.5,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-rea-get",
+     "inicio": "2026-12-13T14:30:00-03:00",
+     "jogo": "Real Sociedad x Getafe",
+     "mercado": "Vitória Real Sociedad",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.58,
+     "p": 0.6012,
+     "odd_casa": 1.58,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-wer-bay",
+     "inicio": "2026-12-13T15:30:00-03:00",
+     "jogo": "Werder Bremen x Bayer Leverkusen",
+     "mercado": "Bayer Leverkusen ou empate",
+     "regra": {
+      "t": "dc",
+      "v": "FE"
+     },
+     "odd": 1.3,
+     "p": 0.5743,
+     "odd_casa": 1.64,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-por-est",
+     "inicio": "2026-12-13T17:30:00-03:00",
+     "jogo": "Porto x Estrela da Amadora",
+     "mercado": "Vitória Porto",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.13,
+     "p": 0.8226,
+     "odd_casa": 1.15,
+     "ok": 1
+    },
+    {
+     "jogo_id": null,
+     "inicio": "2026-12-13T12:00:00-03:00",
+     "jogo": "Ajax x Cambuur",
+     "mercado": "Vitória Ajax",
+     "regra": null,
+     "odd": 1.29,
+     "p": 0.7348,
+     "p_fonte": "odd do site sem margem",
+     "ok": 1
+    },
+    {
+     "jogo_id": null,
+     "inicio": "2026-12-13T18:00:00-03:00",
+     "jogo": "Independiente del Valle x Barcelona SC",
+     "mercado": "Vitória Independiente del Valle",
+     "regra": null,
+     "odd": 1.27,
+     "p": 0.7464,
+     "p_fonte": "odd do site sem margem",
+     "ok": 0
+    },
+    {
+     "jogo_id": "d-lyo-oly",
+     "inicio": "2026-12-13T16:45:00-03:00",
+     "jogo": "Lyon x Olympique de Marseille",
+     "mercado": "Mais de 1.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 1.5
+     },
+     "odd": 1.24,
+     "p": 0.7743,
+     "odd_casa": 1.22,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-cov-ast",
+     "inicio": "2026-12-13T13:30:00-03:00",
+     "jogo": "Coventry City x Aston Villa",
+     "mercado": "Mais de 1.5 gols",
+     "regra": {
+      "t": "gols",
+      "lado": "over",
+      "l": 1.5
+     },
+     "odd": 1.2,
+     "p": 0.828,
+     "odd_casa": 1.14,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-hof-bay",
+     "inicio": "2026-12-13T13:30:00-03:00",
+     "jogo": "Hoffenheim x Bayern de Munique",
+     "mercado": "Ambos marcam: Sim",
+     "regra": {
+      "t": "btts",
+      "v": true
+     },
+     "odd": 1.33,
+     "p": 0.5867,
+     "odd_casa": 1.61,
+     "ok": 1
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "data": "2026-12-13",
+   "site": "Fut365",
+   "codigo": "KAQQTJGJPB",
+   "valor": 5,
+   "odd": 10.503,
+   "descricao": "Múltipla 5 (dom 13/12, 13h33)",
+   "status": "perdeu",
+   "selecoes": [
+    {
+     "jogo_id": "d-par-fio",
+     "inicio": "2026-12-13T14:00:00-03:00",
+     "jogo": "Parma x Fiorentina",
+     "mercado": "Vitória Fiorentina",
+     "regra": {
+      "t": "1x2",
+      "v": "F"
+     },
+     "odd": 1.7,
+     "p": 0.4099,
+     "odd_casa": 2.31,
+     "ok": 0
+    },
+    {
+     "jogo_id": "d-rea-get",
+     "inicio": "2026-12-13T14:30:00-03:00",
+     "jogo": "Real Sociedad x Getafe",
+     "mercado": "Vitória Real Sociedad",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.61,
+     "p": 0.6012,
+     "odd_casa": 1.58,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-rea-osa",
+     "inicio": "2026-12-13T17:00:00-03:00",
+     "jogo": "Real Madrid x Osasuna",
+     "mercado": "Vitória Real Madrid",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.11,
+     "p": 0.7819,
+     "odd_casa": 1.21,
+     "ok": 1
+    },
+    {
+     "jogo_id": "d-dep-ath",
+     "inicio": "2026-12-13T12:15:00-03:00",
+     "jogo": "Deportivo La Coruña x Athletic Bilbao",
+     "mercado": "Vitória Deportivo La Coruña",
+     "regra": {
+      "t": "1x2",
+      "v": "C"
+     },
+     "odd": 1.72,
+     "p": 0.2833,
+     "odd_casa": 3.35,
+     "ok": 0
+    },
+    {
+     "jogo_id": "d-hof-bay",
+     "inicio": "2026-12-13T13:30:00-03:00",
+     "jogo": "Hoffenheim x Bayern de Munique",
+     "mercado": "Vitória Bayern de Munique",
+     "regra": {
+      "t": "1x2",
+      "v": "F"
+     },
+     "odd": 2.01,
+     "p": 0.6525,
+     "odd_casa": 1.45,
+     "ok": 0
+    }
+   ]
   }
  ]
 }
